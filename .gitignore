@@ -1,0 +1,27 @@
+# Sensitive customer-level data
+data/raw/
+data/processed/
+data/*.csv
+!data/sample/
+!data/sample/*.csv
+
+# Explicit customer files
+CRM_Raw_Data.csv
+crm_eda_1_clean.csv
+crm_analyst.csv
+
+# Excel files
+*.xlsx
+
+# Local system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+.venv/
